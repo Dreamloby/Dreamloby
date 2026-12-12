@@ -2,9 +2,12 @@
 <div align="center">
 
 <div align="center">
-  
+
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/37de41ea-ee31-4e8c-9581-0aff1cb37c7e"width="800">
+  <img src="https://github.com/user-attachments/assets/5ecce8d8-0e3b-491b-829a-fe6a687072f7"width="800">
+</p>
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/d4921715-29a9-4a6c-93ea-17d9d0d9be00"width="800">
 </p>
 
 
@@ -52,7 +55,9 @@ Hi, the name is Dreamloby ( Dreamly for short, or dream as my friends call me) o
 
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/422bc07b-2162-4a45-8a73-20675deb3140"width="800">
+  <img src="https://github.com/user-attachments/assets/5ecce8d8-0e3b-491b-829a-fe6a687072f7"width="800">
 </p>
-‎
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/d4921715-29a9-4a6c-93ea-17d9d0d9be00"width="800">
+</p>
 
