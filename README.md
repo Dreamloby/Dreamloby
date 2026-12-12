@@ -32,7 +32,7 @@ Hi, the name is Dreamloby ( Dreamly for short, or dream as my friends call me) o
 
 <details>
   <summary>$\color{#20cac4}{\textbf{INT/DNI}}$</summary>
-  INT: Danganronpa, DRDT, SPlatooon, Miraculous Ladybug, TADC (fandom iwc), KOG, CRK (fandom IWC ok) Undertale/Deltarune, Persona, IDV, Party crashers, Dandys world ( QWEL SUPPORTERS STRICTLY DNI and THOSE fruitcake shipppers, yall know who you are and yall are anoying asf) and more but i aint gonna write them down. DNI: Basic DNI criteria, weirdos in general, NSFW, Darkshipers, proshipers, incest, etc. Also if you support problematic people, if you are under 13 and if you just will bother or insult me ok. Just dont be a weirdo and respect whats written here and it will be fine. 
+  INT: Danganronpa, DRDT, Splatoon, Miraculous Ladybug, TADC (fandom iwc), KOG, CRK (fandom IWC ok) Undertale/Deltarune, Persona, IDV, Party crashers, Dandys world ( QWEL SUPPORTERS STRICTLY DNI and THOSE fruitcake shipppers, yall know who you are and yall are anoying asf) and more but i aint gonna write them down. DNI: Basic DNI criteria, weirdos in general, NSFW, Darkshipers, proshipers, incest, etc. Also if you support problematic people, if you are under 13 and if you just will bother or insult me ok. Just dont be a weirdo and respect whats written here and it will be fine. 
   Also chek my straw for better info everything is there.
   </details>
 
