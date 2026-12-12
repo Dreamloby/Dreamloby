@@ -4,14 +4,14 @@
 <div align="center">
   
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/f28a2166-a0ff-4c92-948b-27f625db3c33"width="1000">
+  <img src="https://github.com/user-attachments/assets/37de41ea-ee31-4e8c-9581-0aff1cb37c7e"width="800">
 </p>
 
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=georgia&weight=100&duration=4000&pause=1000&color=8BC519&width=435&lines=Let+me+guess%2C+another+collage+of+selfies%3F)](https://git.io/typing-svg)
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/d64f542f-10cb-4289-9333-3ee7c7a4187c"width="800">
+  <img src="https://github.com/user-attachments/assets/d64f542f-10cb-4289-9333-3ee7c7a4187c"width="700">
 </p>
 
   <p align="center"> $\color{#20cac4}{\textbf{Massive place holder while i rmk all of this github ok}}$
@@ -52,7 +52,7 @@ Hi, the name is Dreamloby ( Dreamly for short, or dream as my friends call me) o
 
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/bc3df387-8eba-43c0-be25-3efd53963b42"width="1000">
+  <img src="https://github.com/user-attachments/assets/422bc07b-2162-4a45-8a73-20675deb3140"width="800">
 </p>
 ‎
 
